@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+/examples/*/output/
+/extras/output/*
+!/extras/output/riesz_polynomial_tower.gif
